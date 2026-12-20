@@ -1,21 +1,21 @@
-# Api de Movies
+# Movies API
 
-Projeto desenvolvido em Django para Api de Filmes.
+A project developed using Django for a Movies API.
 
-## Tecnologias
+## Technologies
 
 - Python
-- Django Rest Framework
-- Autentificação (JWT)
+- Django REST Framework
+- Authentication (JWT)
 - Git
 
-## Funcionalidades
+## Features
 
-- CRUD Completo de Movies
-- Pesquisa Generos/Reviews/Ator ou Atriz
-- Edição Generos/Reviews/Ator ou Atriz
-- Exclusão Generos/Reviews/Ator ou Atriz
+- Full CRUD operations for movies
+- Search for genres, reviews, or actors/actresses
+- Edit genres, reviews, or actors/actresses
+- Delete genres, reviews, or actors/actresses
 
-## Autor
+## Author
 
 Gustavo Koehler
